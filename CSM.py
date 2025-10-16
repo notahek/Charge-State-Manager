@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 
+import time
+
 path = "/sys/bus/platform/drivers/ideapad_acpi/VPC2004:00/conservation_mode"
 
 try:
@@ -22,3 +24,5 @@ try:
 except Exception as error:
     if type(error) == PermissionError:
         print(f"Please run the script with admin permissions!\t [FAILED] \n")
+
+time.sleep(2)
